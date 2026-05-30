@@ -195,7 +195,6 @@ function Do-Battle($mon) {
     while ($script:P.HP -gt 0 -and $mon.HP -gt 0) {
         [Console]::Clear()
         $p=$script:P
-        $mColor="Red"
         Write-Host ""
         Write-Host ("  +-- BATTLE: " + $mon.N + " " + ("-"*[Math]::Max(0,34-$mon.N.Length)) + "+") -ForegroundColor Cyan
         Write-Host ""
